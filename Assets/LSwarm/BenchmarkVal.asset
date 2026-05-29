@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67a9535174c8446fa1ea1f722633ab80, type: 3}
+  m_Name: BenchmarkVal
+  m_EditorClassIdentifier: 
+  currentTotalAgents: 7
+  maxTotalAgents: 10
+  Benchmarks:
+  - numberOfAgents: 2
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.10012953
+    totalCollisions: 0
+    totalReward: 53.075478
+    successRate: 0
+  - numberOfAgents: 3
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.038327716
+    totalCollisions: 11
+    totalReward: 39.303566
+    successRate: 0
+  - numberOfAgents: 4
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.04871388
+    totalCollisions: 11
+    totalReward: 24.815535
+    successRate: 0.25
+  - numberOfAgents: 5
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.044208255
+    totalCollisions: 23
+    totalReward: 28.389828
+    successRate: 0
+  - numberOfAgents: 6
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.054838583
+    totalCollisions: 13
+    totalReward: 40.916023
+    successRate: 0
+  - numberOfAgents: 7
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.03094254
+    totalCollisions: 11
+    totalReward: 24.15034
+    successRate: 0
+  - numberOfAgents: 8
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.041641314
+    totalCollisions: 30
+    totalReward: 34.172707
+    successRate: 0
+  - numberOfAgents: 9
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.038761657
+    totalCollisions: 30
+    totalReward: 44.639538
+    successRate: 0
+  - numberOfAgents: 10
+    cumulativeComputeTime: 0
+    computeSteps: 20
+    finalComputeTimeAverageTime: 0.041089334
+    totalCollisions: 30
+    totalReward: 34.700832
+    successRate: 0
+  - numberOfAgents: 6
+    cumulativeComputeTime: 0
+    computeSteps: 200
+    finalComputeTimeAverageTime: 0.05407511
+    totalCollisions: 295
+    totalReward: 91.195625
+    successRate: 0.8333333
+  numberOfSteps: 200
